@@ -86,24 +86,3 @@ Ağırlıklı olarak **Backend geliştirme**, **veritabanı sistemleri**, **yapa
 </div>
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=20,24,27,30&height=2)
-
-## :bar_chart: &nbsp;GitHub İstatistikleri
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aybukeunal18-blip&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aybukeunal18-blip&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" height="170" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aybukeunal18-blip&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=6" alt="En Çok Kullanılan Diller" height="170" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aybukeunal18-blip&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae" width="95%" alt="Aktivite Grafiği" />
-</div>
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,24,27,30&height=120&section=footer)
